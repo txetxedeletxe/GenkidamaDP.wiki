@@ -5,7 +5,7 @@ This is the home page of the GenkidamaDP wiki, in this page I will layout the sk
 # Project description
 * [Project scope](https://github.com/sophyelord/GenkidamaDP/wiki/Project-scope)
 * [Initial project scope](https://github.com/sophyelord/GenkidamaDP/wiki/Initial-project-scope)
-* Project vision (further down the line).
+* [Project vision](https://github.com/sophyelord/GenkidamaDP/wiki/Project-vision) (further down the line).
 
 # Schedule
 * Short sighted schedule
