@@ -1,0 +1,3 @@
+The vision behind the GenkidamaDP project is to build a easy-to-use API that can help with very high compute managerial problems (like crypto-currency mining or searching problems such as genetic searching, see [AkumaEvolution](https://github.com/sophyelord/AkumaEvolution) project) by merging together the compute power of an arbitrary large amount of computers.
+
+The beauty of GenkidamaDP (if it is ever conceived) is that almost any computer can be added to this computation network and add to the net performance of it, to achieve that we use the java platform which is a perfect platform because it is very widely spread and it runs on top of abstract hardware (the Java JVM) negating many of the hardware dependent problems that would appear without that added layer.
