@@ -3,8 +3,8 @@ Welcome to the GenkidamaDP wiki!
 This is the home page of the GenkidamaDP wiki, in this page I will layout the skeleton of the wiki and expose a bunch of internal links to pages which will explain their topics at the adequate level of detail.
 
 # Project description
-* Project scope
-* Initial project scope
+* [Project scope](https://github.com/sophyelord/GenkidamaDP/wiki/Project-scope)
+* [Initial project scope](https://github.com/sophyelord/GenkidamaDP/wiki/Initial-project-scope)
 * Project vision (further down the line).
 
 # Schedule
