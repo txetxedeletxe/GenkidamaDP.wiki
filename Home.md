@@ -20,7 +20,7 @@ This is the home page of the GenkidamaDP wiki, in this page I will layout the sk
 * [Infrastructure](https://github.com/sophyelord/GenkidamaDP/wiki/Infrastructure)
 * [Team](https://github.com/sophyelord/GenkidamaDP/wiki/Team)
 * [Hardware](https://github.com/sophyelord/GenkidamaDP/wiki/Hardware)
-* Software
+* [Software](https://github.com/sophyelord/GenkidamaDP/wiki/Software)
 * Knowledge
 
 # Methodology
