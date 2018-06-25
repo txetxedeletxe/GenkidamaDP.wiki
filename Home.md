@@ -9,7 +9,7 @@ This is the home page of the GenkidamaDP wiki, in this page I will layout the sk
 
 # Schedule
 * [Short sighted schedule](https://github.com/sophyelord/GenkidamaDP/wiki/Short-sighted-schedule)
-* Long term schedule
+* [Long term schedule](https://github.com/sophyelord/GenkidamaDP/wiki/Long-term-schedule)
 
 # Risks
 * Technical risks
