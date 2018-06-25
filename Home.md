@@ -13,7 +13,7 @@ This is the home page of the GenkidamaDP wiki, in this page I will layout the sk
 
 # Risks
 * [Technical risk](https://github.com/sophyelord/GenkidamaDP/wiki/Technical-risk)
-* Human risk
+* [Human risk](https://github.com/sophyelord/GenkidamaDP/wiki/Human-risk)
 * Other risks
 
 # Environment
