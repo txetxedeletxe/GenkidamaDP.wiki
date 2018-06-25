@@ -1,0 +1,3 @@
+I haven't got much to say in this section, the future is uncertain and I am not just saying that. As of now the project is at a very early state and there are too many unknown variables, so predicting at a long term is useless. To get a broader picture of what's to come have a look at the [Project vision](https://github.com/sophyelord/GenkidamaDP/wiki/Project-vision) page on the wiki.
+
+However I do want to point out that this project will probably never be quite complete as I intend to use it as a tool myself and will probably add features as I feel the need for them even once the main features are implemented.
