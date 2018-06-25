@@ -1,0 +1,1 @@
+As mentioned in [Other risks](https://github.com/sophyelord/GenkidamaDP/wiki/Other-risk) the infrastructure of the project is rather lackluster, it consists of the town library and my home neither of which (especially my home) being a very good hosting site for the project, then again I don't have a team to host.
