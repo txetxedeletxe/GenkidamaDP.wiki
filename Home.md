@@ -14,10 +14,10 @@ This is the home page of the GenkidamaDP wiki, in this page I will layout the sk
 # Risks
 * [Technical risk](https://github.com/sophyelord/GenkidamaDP/wiki/Technical-risk)
 * [Human risk](https://github.com/sophyelord/GenkidamaDP/wiki/Human-risk)
-* Other risks
+* [Other risks](https://github.com/sophyelord/GenkidamaDP/wiki/Other-risk)
 
 # Environment
-* Infrastructure
+* [Infrastructure](https://github.com/sophyelord/GenkidamaDP/wiki/Infrastructure)
 * Team
 * Hardware
 * Software
