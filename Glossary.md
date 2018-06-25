@@ -1,0 +1,2 @@
+## Compute device
+Computer (anything that can run a JVM) that is running an instance of GenkidamaCD (Genkidama Compute Device) and is possibly connected to a GenkidamaHost. The compute device is a slave of the host and  can be mandated the computation of certain code on certain data.
