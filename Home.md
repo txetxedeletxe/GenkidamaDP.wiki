@@ -18,7 +18,7 @@ This is the home page of the GenkidamaDP wiki, in this page I will layout the sk
 
 # Environment
 * [Infrastructure](https://github.com/sophyelord/GenkidamaDP/wiki/Infrastructure)
-* Team
+* [Team](https://github.com/sophyelord/GenkidamaDP/wiki/Team)
 * Hardware
 * Software
 * Knowledge
