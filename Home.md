@@ -21,7 +21,14 @@ This is the home page of the GenkidamaDP wiki, in this page I will layout the sk
 * [Team](https://github.com/sophyelord/GenkidamaDP/wiki/Team)
 * [Hardware](https://github.com/sophyelord/GenkidamaDP/wiki/Hardware)
 * [Software](https://github.com/sophyelord/GenkidamaDP/wiki/Software)
-* Knowledge
+* [Knowledge](https://github.com/sophyelord/GenkidamaDP/wiki/Knowledge)
 
 # Methodology
 * Tailored AUP
+
+# Phases
+
+# Iterations
+
+# Glossary
+* Glossary
