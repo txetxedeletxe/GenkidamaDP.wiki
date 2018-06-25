@@ -24,7 +24,7 @@ This is the home page of the GenkidamaDP wiki, in this page I will layout the sk
 * [Knowledge](https://github.com/sophyelord/GenkidamaDP/wiki/Knowledge)
 
 # Methodology
-* Tailored AUP
+* [Tailored AUP](https://github.com/sophyelord/GenkidamaDP/wiki/Tailored-AUP)
 
 # Phases
 
