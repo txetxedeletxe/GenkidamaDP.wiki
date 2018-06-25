@@ -9,5 +9,7 @@ Also a core idea of the project is that it must be easy to set up a computation 
 ## GPU (Graphic Processing Unit)
 GPGPUs (General Purpose GPU) have some of the most advanced architectures for certain type of tasks (tasks that require parallel computing on parallel data), and are currently being utilized in many industries that need massive computations done in real-time (e.g. self driving cars, real-time neural-network inference, real-time graphics) or absurdly big computations over a practical amount of time (e.g. searching problems like neural network training, photo realistic graphics and simulation). Needless to say, the ability to support heterogeneous (CPU and GPU, and possibly other more specific hardware) programming is a killer feature and is one of the aspects that defines the project.
 
+# Paradigm and Flexibility
+In terms of how this libraries are thought to be leveraged as, I expect that the programming paradigm that is followed is easy to learn and to use, but most importantly it must be flexible and allow for the execution of very different programs and provide tools to tune the performance to make the most out of each program properties. That's why I am dividing the architecture into several layers that provide different amount of control over the system at different complexities and I am making the top layers object oriented and _loose coupled_ and the bottom layers _tight coupled_ and more procedural.
 
 
