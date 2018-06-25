@@ -1,0 +1,3 @@
+Well, to be honest the biggest threat to this project might be the human risk as the team only consists of me and I'm not particularly experienced, in fact I am doing many things for the first time. I do already realize that I do not have the required skills to entail this project but I hope to get those skills on the go and if that's not even possible then at least I will have learned something from the experience. 
+
+For those wondering, I am a second grade computer science student with the knowledge that that implies and maybe some more that I obtained through my hobbies.
