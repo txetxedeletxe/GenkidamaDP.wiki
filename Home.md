@@ -12,7 +12,7 @@ This is the home page of the GenkidamaDP wiki, in this page I will layout the sk
 * [Long term schedule](https://github.com/sophyelord/GenkidamaDP/wiki/Long-term-schedule)
 
 # Risks
-* Technical risks
+* [Technical risk](https://github.com/sophyelord/GenkidamaDP/wiki/Technical-risk)
 * Human risk
 * Other risks
 
