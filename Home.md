@@ -31,4 +31,4 @@ This is the home page of the GenkidamaDP wiki, in this page I will layout the sk
 # Iterations
 
 # Glossary
-* Glossary
+* [Glossary](https://github.com/sophyelord/GenkidamaDP/wiki/Glossary)
