@@ -4,7 +4,7 @@
 * Java Language Interface
 * Multi-threaded application development
 
-#Harnessed knowledge
+# Harnessed knowledge
 * Basic math
 * Basic programming 
 * Modular and object oriented programming
