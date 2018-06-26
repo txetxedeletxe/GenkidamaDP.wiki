@@ -1,0 +1,1 @@
+This iteration defines the Inception phase because this is the only iteration in the phase, so if you want to know about iteration 0 just have a look at the [Inception](https://github.com/sophyelord/GenkidamaDP/wiki/Inception) page on the wiki and pretend it says "iteration" wherever it says "phase".
