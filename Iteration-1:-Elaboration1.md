@@ -1,0 +1,12 @@
+In this iteration that kicks-off the Elaboration phase, a potential architecture for the system is devised and prototype software is written with the core functions of the wanted system in order to proof the architecture. Modeling is essential in this iteration as a good architecture must be established (doesn't need to be perfect, problems will be dealt with as time progresses and issues arise). A further iteration will be set up in this phase if there are too many problems or some polishing is required to progress.
+
+# To be done
+* Implement the 4 specified use-cases
+  * [Connection](https://github.com/sophyelord/GenkidamaDP/issues/2)
+  * [Code transmission](https://github.com/sophyelord/GenkidamaDP/issues/3)
+  * [Computation kick](https://github.com/sophyelord/GenkidamaDP/issues/4)
+  * [Result retrieval](https://github.com/sophyelord/GenkidamaDP/issues/5)
+* Provide insight about the iteration
+
+# Insight
+# Post-iteration analysis
