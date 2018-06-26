@@ -17,4 +17,9 @@ In this phase, I lay the basis for the project, for that I write down some guide
 * Schedule good so far
 
 # Post-phase analysis
-So far so good, took approximately the time that
+So far so good, took approximately the time that I was expecting it to take, and there is now some half-solid grounds on which to work on.
+
+Some things that I would like done in some future iteration are:
+* Tidying up the Wiki
+* Defining a project system
+* Defining artifact types
