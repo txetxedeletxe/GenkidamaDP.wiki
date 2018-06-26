@@ -33,6 +33,6 @@ This is the home page of the GenkidamaDP wiki, in this page I will layout the sk
 * Deployment
 
 # Iterations
-* Iteration 0: Inception
+* [Iteration 0: Inception](https://github.com/sophyelord/GenkidamaDP/wiki/Iteration-0:-Inception)
 # Glossary
 * [Glossary](https://github.com/sophyelord/GenkidamaDP/wiki/Glossary)
