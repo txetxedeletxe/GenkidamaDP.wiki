@@ -34,5 +34,7 @@ This is the home page of the GenkidamaDP wiki, in this page I will layout the sk
 
 # Iterations
 * [Iteration 0: Inception](https://github.com/sophyelord/GenkidamaDP/wiki/Iteration-0:-Inception)
+* [Iteration 1: Elaboration1](https://github.com/sophyelord/GenkidamaDP/wiki/Iteration-1:-Elaboration1)
+
 # Glossary
 * [Glossary](https://github.com/sophyelord/GenkidamaDP/wiki/Glossary)
