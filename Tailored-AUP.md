@@ -10,5 +10,6 @@ As of now I can only state intrinsic features of the AUP and maybe some observat
 * Unit testing of each requirement
 * Showcase testing of each iteration
 * Aim for generality when possible, don't get bogged down in the "what-if"s, it will be resolved later.
+* Don't overdo it
 
 This is what I can say it worked up until now and I don't want to drop, I expect these to stay as they are but if I notice I was mistaken I won't hesitate to erase some details, I also expect the list to expand but not to get to big so as to accommodate for ambiguity.
