@@ -10,4 +10,5 @@ In this iteration that kicks-off the Elaboration phase, a potential architecture
 
 # Insight
 * Need to define testing methodologies (JUnit?)
+* Need to define exceptions.
 # Post-iteration analysis
