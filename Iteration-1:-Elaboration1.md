@@ -9,4 +9,5 @@ In this iteration that kicks-off the Elaboration phase, a potential architecture
 * Provide insight about the iteration
 
 # Insight
+* Need to define testing methodologies (JUnit?)
 # Post-iteration analysis
