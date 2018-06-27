@@ -7,6 +7,10 @@ In the Elaboration phase a prototype/base architecture is proposed for the softw
   * [Code transmission](https://github.com/sophyelord/GenkidamaDP/issues/3)
   * [Computation kick](https://github.com/sophyelord/GenkidamaDP/issues/4)
   * [Result retrieval](https://github.com/sophyelord/GenkidamaDP/issues/5)
+* Learn about
+  * Event driven programming
+  * Multi-threading
+  * Network connectivity (sockets, TCP, application label options)
 * Provide useful insight into problems that arose
 * Provide insight into development process efficiency
 * Provide insight into risks (knowledge). 
