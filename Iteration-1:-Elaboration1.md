@@ -1,4 +1,4 @@
-In this iteration that kicks-off the Elaboration phase, a potential architecture for the system is devised and prototype software is written with the core functions of the wanted system in order to proof the architecture. Modeling is essential in this iteration as a good architecture must be established (doesn't need to be perfect, problems will be dealt with as time progresses and issues arise). A further iteration will be set up in this phase if there are too many problems or some polishing is required to progress.
+In this iteration that kicks-off the Elaboration phase, a potential architecture for the system is devised and prototype software is written with the core functions of the wanted system in order to prove the architecture. Modeling is essential in this iteration as a good architecture must be established (doesn't need to be perfect, problems will be dealt with as time progresses and issues arise). A further iteration will be set up in this phase if there are too many problems or some polishing is required to progress.
 
 # To be done
 * Implement the 4 specified use-cases
@@ -11,4 +11,6 @@ In this iteration that kicks-off the Elaboration phase, a potential architecture
 # Insight
 * Need to define testing methodologies (JUnit?)
 * Need to define exceptions.
+* I am doing very good on laying out an architecture (using interfaces and abstract classes as means to abstraction), but not so good at detailing and implementing those abstractions... Gotta get more pragmatic.
+
 # Post-iteration analysis
