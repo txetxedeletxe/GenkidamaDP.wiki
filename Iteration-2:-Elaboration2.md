@@ -7,6 +7,9 @@ This iteration should end with the Elaboration phase and complete the "Prototype
 * Implement the missing 2 specified use-cases
   * [Computation kick](https://github.com/sophyelord/GenkidamaDP/issues/4)
   * [Result retrieval](https://github.com/sophyelord/GenkidamaDP/issues/5)
+* Unit testing
+* Prototype testing
+* Architectural refinement
 * Provide insight about the iteration
 
 # Insight
