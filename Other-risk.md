@@ -1,1 +1,0 @@
-As of now I do not identify many other risk apart from the technical and human factors (which are large enough on their own), the only thing I devise being a problem is the lack of a good physical space suited to hosting the project, but I'm not positive that it is a real or enumeration-worthy risk. I will add more risks as they turn up or I imagine them.
