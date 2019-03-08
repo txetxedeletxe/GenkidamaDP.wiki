@@ -1,10 +1,22 @@
 # Abstract
-The **GenkidamaDP** project consists on creating an **API** that will aid in writing high compute managerial programs to run distributively in many "compute devices" of any kind and of any compute capability(a PC, a raspberry PI, a smartphone... anything that can run a JVM) . This is to be achieved with efficiency in mind avoiding overhead due to synchronization, at the end of the day this is an application to speed up the execution of programs.
+The **GenkidamaDP** project consists on creating an **environment** that will aid in writing high compute managerial programs to run distributively in many "compute devices". 
 
-The connection to compute devices is performed through the network interface (it can use a LAN or the Internet, but of course there are different connection overheads). The system is supposed to be centralized, there is a host that mandates what program will be run. The application must be able to leverage any type of connection (whether it has high or low throughput and/or delay).
+# Environment description
+The environment includes the following elements:
+* A network application protocol (**Genkidama**)
+* An implementation of the "Compute Device" application side (**GenkidamaCD**).
+* An implementation of the "Host" application side (**GenkidamaH**).
+* A definition of an **API** of which **GenkidamaH** is a implementation and can be used to write applications
 
-# Scope Refinement
-There are two products that must be generated from this project:
- * **GenkidamaCD**: is the software that runs on the machines that do the computation. The genkidamaCD is software that complies with the Genkidama application protocol. The project will produce a default implementation of the GenkidamaCD and a bunch of interfaces to interact with it from a user interface and to allow reimplementaion of parts of the default implementation.
+# Scope refinement
+## API
+The most important element of the environment in terms of functional requirements is the **API**. The API must be multi-layer. Each layer enables different levels of control at a different abstraction level. Top levels are very abstract and provide very little control over the processes but are very easy to use, while lower levels are not as straightforward but there is more control over the atomic actions.
 
- * **GenkidamaH**: is the API that allows to interact with a Genkidama context over the network. It implements the interfaces (at different levels) that allow programs to be written on top of it. (And, of course, fully complies with the application protocol).
+The higher level interfaces are meant for very canonical problems which have little exploitable properties. The lower level interfaces have to be used if fine-grain control is needed. In general all interfaces are meant to be used at the same time for the highest control/complexity ratio.
+
+The higher level interfaces are supposed to have few functions that do plenty of behind the scenes work whereas the lower level interfaces have plenty of functions that do very atomic work.
+
+Ideally each interface level should be implemented on top of the interface immediately bellow, but that is a problem of the **GenkidamaH** implementation.
+
+## Genkidama network application protocol
+The Genkidama application protocol runs on top of the TCP transport protocol in the network protocol stack. The protocol is a client-server protocol (where the machine running GenkidamaH is the client and the one running GenkidamaCD), it is thus asymmetric. The protocol operates at byte level and defines the commands and the command syntax to enable the use cases. The command list should be as minimalist as possible but the commands have to be at a tangible level of refinement. This might compromise performance at first, to fix that, commands may be added further down the line to close these performance gaps. Testing will dictate which additional commands are critical. 
