@@ -26,3 +26,9 @@ The protocol is a client-server protocol (where the machine running GenkidamaH i
 The protocol operates at byte level and defines the commands and the command syntax to enable the use cases. 
 
 The command list should be as minimalist as possible but the commands have to be at a tangible level of refinement. This might compromise performance at first, to fix that, commands may be added further down the line to close these performance gaps. Testing will dictate which additional commands are critical. 
+
+## GenkidamaH
+The default implementation for the Host implements the API and is the element that drives the project, as it acts as a beacon of the implemented use-cases. GenkidamaH is designed around the abstract state machine design pattern. It shares the connection and domain part with GenkidamaCD and is responsible for the non-functional requirements. The design is modular and aligns pretty well with the layered design of the API.
+
+## GenkidamaCD
+The default implementation for the compute device. Defines how a device processes the queries from the host. The compute device has its own set of additional requirements. The design is also interfaced as expandability is a pursued property of the implementation. The performance non-functional requirements are very sensitive about the GenkidamaCD implementation, something to bear in mind.
