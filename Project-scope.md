@@ -19,4 +19,10 @@ The higher level interfaces are supposed to have few functions that do plenty of
 Ideally each interface level should be implemented on top of the interface immediately bellow, but that is a problem of the **GenkidamaH** implementation.
 
 ## Genkidama network application protocol
-The Genkidama application protocol runs on top of the TCP transport protocol in the network protocol stack. The protocol is a client-server protocol (where the machine running GenkidamaH is the client and the one running GenkidamaCD), it is thus asymmetric. The protocol operates at byte level and defines the commands and the command syntax to enable the use cases. The command list should be as minimalist as possible but the commands have to be at a tangible level of refinement. This might compromise performance at first, to fix that, commands may be added further down the line to close these performance gaps. Testing will dictate which additional commands are critical. 
+The Genkidama application protocol runs on top of the TCP transport protocol in the network protocol stack. 
+
+The protocol is a client-server protocol (where the machine running GenkidamaH is the client and the one running GenkidamaCD), it is thus asymmetric. 
+
+The protocol operates at byte level and defines the commands and the command syntax to enable the use cases. 
+
+The command list should be as minimalist as possible but the commands have to be at a tangible level of refinement. This might compromise performance at first, to fix that, commands may be added further down the line to close these performance gaps. Testing will dictate which additional commands are critical. 
