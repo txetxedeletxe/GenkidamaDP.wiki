@@ -12,12 +12,6 @@ The environment includes the following elements:
 ## API
 The most important element of the environment in terms of functional requirements is the **API**. The API must be multi-layer. Each layer enables different levels of control at a different abstraction level. Top levels are very abstract and provide very little control over the processes but are very easy to use, while lower levels are not as straightforward but there is more control over the atomic actions.
 
-The higher level interfaces are meant for very canonical problems which have little exploitable properties. The lower level interfaces have to be used if fine-grain control is needed. In general all interfaces are meant to be used at the same time for the highest control/complexity ratio.
-
-The higher level interfaces are supposed to have few functions that do plenty of behind the scenes work whereas the lower level interfaces have plenty of functions that do very atomic work.
-
-Ideally each interface level should be implemented on top of the interface immediately bellow, but that is a problem of the **GenkidamaH** implementation.
-
 ## Genkidama network application protocol
 The Genkidama application protocol runs on top of the TCP transport protocol in the network protocol stack. 
 
