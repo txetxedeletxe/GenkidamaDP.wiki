@@ -5,3 +5,4 @@ The critical features include:
 * host produces a computation in the compute device
 * compute device sends result of computation to host
 
+The initial project scope covers the phases till the elaboration milestone.
