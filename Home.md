@@ -10,7 +10,7 @@ This is the home page of the GenkidamaDP wiki, in this page I will layout the sk
 * [Project vision](https://github.com/sophyelord/GenkidamaDP/wiki/Project-vision) (further down the line)
 # Products
 * [Genkidama (application protocol)](https://github.com/sophyelord/GenkidamaDP/wiki/Genkidama-(application-protocol))
-* Genkidama API 
+* [Genkidama API](https://github.com/sophyelord/GenkidamaDP/wiki/Genkidama-API) 
 * GenkidamaH
 * GenkidamaCD
 # Methodology
