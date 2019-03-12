@@ -14,7 +14,7 @@ This is the home page of the GenkidamaDP wiki, in this page I will layout the sk
 
 # Phases
 * Inception
-* [Elaboration](https://github.com/sophyelord/GenkidamaDP/wiki/Elaboration)
+* Elaboration
 * Construction
 * Deployment
 
