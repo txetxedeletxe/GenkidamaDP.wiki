@@ -1,0 +1,8 @@
+The application protocol that allows the client and the server to exchange information and ultimately enables the use-cases. The protocol sits on top of TCP and is stateful because the use-cases demand it so.
+
+# Design
+The design philosophy of the protocol is a hierarchical one. We first design a layout that all commands must follow and we refine it by levels, so the next level might represent some types of commands and define properties for these and so on. The design will produce a hierarchy or tree where the leafs are the possible syntax of the commands of the protocol. This seems to be a good design methodology since the parsing will be made easier since we can have many context paresers.
+
+The command list must be kept to a minimum. For that commands should be as abstract as possible, however some level of concreteness is needed to balance number of commands and parametrization of commands. Each command should feel single purpose and commands shall have only as many parameters as the purpose of the command may suggest.
+
+The following design paths rasises the question of performance. Because of abstractions, properties about commands are hidden as much as possible, so as to provide each layer the right amount of specificity. It may happen that hiding information may create unnecesary overhead. In these situations, and only if it is a great burden for the application, there is the possibility to enter commands that do not fit so well on the hierarchy so as to improve the non-functional requirements of the application. Of course, such practices should be kept to a minimum and the bodge should come as an extra, more efficient alternative, to an already existing procedure to do the same.
