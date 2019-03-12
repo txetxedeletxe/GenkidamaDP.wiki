@@ -12,6 +12,6 @@ Ideally each interface level should be implemented on top of the interface immed
 These are the API layers at the identified levels, from lowermost to uppermost level:
 * **Application protocol layer**: Connect , send parametrized commands to the server, and receive parametrized commnad responses
 * **GenkidamaCD layer**: Wrapper, of the **Application protocol layer**, this layer represents a Compute Device and the operations that are allowed with it.
-* ** Genkidama context layer** : Wrappes various GenkidamaCD objects and represents a context in which a distributed computation is executed. 
+* **Genkidama context layer** : Wrappes various GenkidamaCD objects and represents a context in which a distributed computation is executed. 
 
 
