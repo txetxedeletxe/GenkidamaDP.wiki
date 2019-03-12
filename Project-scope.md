@@ -12,6 +12,8 @@ The environment includes the following elements:
 ## API
 The most important element of the environment in terms of functional requirements is the **API**. The API must be multi-layer. Each layer enables different levels of control at a different abstraction level. Top levels are very abstract and provide very little control over the processes but are very easy to use, while lower levels are not as straightforward but there is more control over the atomic actions.
 
+[Read more](https://github.com/sophyelord/GenkidamaDP/wiki/Genkidama-API)
+
 ## Genkidama network application protocol
 The Genkidama application protocol runs on top of the TCP transport protocol in the network protocol stack. 
 
@@ -21,6 +23,7 @@ The protocol operates at byte level and defines the commands and the command syn
 
 The command list should be as minimalist as possible but the commands have to be at a tangible level of refinement. This might compromise performance at first, to fix that, commands may be added further down the line to close these performance gaps. Testing will dictate which additional commands are critical. 
 
+[Read more](https://github.com/sophyelord/GenkidamaDP/wiki/Genkidama-(application-protocol))
 ## GenkidamaH
 The default implementation for the Host implements the API and is the element that drives the project, as it acts as a beacon of the implemented use-cases. GenkidamaH is designed around the abstract state machine design pattern. It shares the connection and domain part with GenkidamaCD and is responsible for the non-functional requirements. The design is modular and aligns pretty well with the layered design of the API.
 
