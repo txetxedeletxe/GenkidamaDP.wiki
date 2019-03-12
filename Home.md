@@ -8,7 +8,11 @@ This is the home page of the GenkidamaDP wiki, in this page I will layout the sk
 * [Project scope](https://github.com/sophyelord/GenkidamaDP/wiki/Project-scope)
 * [Initial project scope](https://github.com/sophyelord/GenkidamaDP/wiki/Initial-project-scope)
 * [Project vision](https://github.com/sophyelord/GenkidamaDP/wiki/Project-vision) (further down the line)
-
+# Products
+* Genkidama (application protocol)
+* Genkidama API 
+* GenkidamaH
+* GenkidamaCD
 # Methodology
 * [Tailored AUP](https://github.com/sophyelord/GenkidamaDP/wiki/Tailored-AUP)
 
