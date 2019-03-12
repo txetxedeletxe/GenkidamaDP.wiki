@@ -13,12 +13,11 @@ This is the home page of the GenkidamaDP wiki, in this page I will layout the sk
 * [Tailored AUP](https://github.com/sophyelord/GenkidamaDP/wiki/Tailored-AUP)
 
 # Phases
-* [Inception](https://github.com/sophyelord/GenkidamaDP/wiki/Inception)
+* Inception
 * [Elaboration](https://github.com/sophyelord/GenkidamaDP/wiki/Elaboration)
 * Construction
 * Deployment
 
 # Iterations
-* Iteration 0: Ineption 1
 # Glossary
 * [Glossary](https://github.com/sophyelord/GenkidamaDP/wiki/Glossary)
